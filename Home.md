@@ -47,24 +47,6 @@ Boundary value testing ensures edge cases are handled correctly.
 ---
 
 ### **5. Implementation and Test Cases in JUnit (10 pts)**  
-Here’s the implementation of the `average` function and JUnit test cases:
-
-#### **Average.java**  
-```java
-public class Average {
-    public int average(int k, int[] list) {
-        int average = 0;
-        int n = Math.min(k, list.length);
-        if (n > 0) {
-            for (int i = 0; i < n; i++) {
-                average += list[i];
-            }
-            average = average / n;
-        }
-        return average;
-    }
-}
-```
 
 #### **AverageTest.java**  
 ```java
